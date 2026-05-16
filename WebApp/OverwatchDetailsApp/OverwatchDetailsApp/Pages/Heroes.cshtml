@@ -1,0 +1,24 @@
+﻿@page
+@using RanksLibrary
+@using RanksLibrary.Heroes
+@using ManagersLibrary
+@model HeroesModel
+@{
+    ViewData["Title"] = "All Heroes";
+}
+
+<div id="heroes">
+    @foreach (HeroDetails hero in Model.GetHeroManager().GetAllHeroes())
+    {
+        <a b-uuvw0u146z class='hero_card' asp-page="Hero-Detail" asp-route-key="@hero.Key">
+            <div style='width: 55%;padding:20px;float:left;'>
+                <img src="@hero.portrait">
+            </div>
+            <div style="width:40%;padding:20px;float:left;">
+                <h1><b>@hero.name</b></h1>
+                <h4 style="text-transform: capitalize;"><b><i>@hero.role</i></b></h4>
+                <p>@hero.description</p>
+            </div>
+        </a>
+    }
+</div>

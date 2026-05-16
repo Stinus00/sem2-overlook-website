@@ -1,0 +1,48 @@
+﻿.midnav {
+    overflow: hidden;
+    background-color: lightgrey;
+}
+
+    .midnav a {
+        float: left;
+        margin-left: 100px;
+        display: block;
+        color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        border-bottom: 3px solid transparent;
+    }
+
+    .midnav a:hover {
+        border-bottom: 3px solid red;
+    }
+
+    .midnav a.active {
+        border-bottom: 3px solid red;
+    }
+
+/*#reviews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}*/
+
+.commentbox {
+    margin: 20px;
+    margin-top: 0;
+    padding: 20px;
+    width: 80%;
+    color: white;
+    background-color: #606071;
+    margin-left: 10%;
+}
+
+.reviewdiv {
+    overflow: hidden;
+    width: 100%;
+    background-color: #3D3D49;
+    position: absolute;
+    left: 0;
+}

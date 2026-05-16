@@ -1,0 +1,118 @@
+#detail[b-q5xycyfza0] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heroSummary[b-q5xycyfza0] {
+    width: 55%;
+}
+
+.storySummary[b-q5xycyfza0] {
+    width: 40%;
+}
+
+.textboxIcon[b-q5xycyfza0] {
+  width: 550px;
+  height: 350px;
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.offsetimg[b-q5xycyfza0] {
+  padding: 20px;
+}
+
+.hpbarborder[b-q5xycyfza0] {
+  height: 30px;
+  width: 250px;
+  margin: 20px;
+  margin-top: 0px;
+  border: 1px solid black;
+  border-right: 0px;
+}
+
+.hpbarhealth[b-q5xycyfza0] {
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbarshield[b-q5xycyfza0] {
+  height: 100%;
+  background-color: aqua;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbararmor[b-q5xycyfza0] {
+  height: 100%;
+  background-color: orange;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.abilitysummary[b-q5xycyfza0] {
+  float: left;
+  margin: 20px;
+  margin-top: 0;
+  padding: 20px;
+  width: 550px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color: aqua;
+}
+
+.abilitysummaryicon[b-q5xycyfza0]
+{
+  max-width: 200px;
+}
+
+.center[b-q5xycyfza0] {
+  display: block;
+  margin:auto;
+}
+
+.commentbox[b-q5xycyfza0] {
+    margin: 20px;
+    margin-top: 0;
+    padding: 20px;
+    width: 80%;
+    color: white;
+    background-color: #606071;
+    margin-left: 10%;
+}
+
+.reviewdiv[b-q5xycyfza0] {
+    overflow: hidden;
+    width: 100%;
+    background-color: #3D3D49;
+    position:absolute;
+    left:0;
+}
+
+@media only screen and (max-width: 1200px) {
+    .heroSummary[b-q5xycyfza0] {
+        width: 100%;
+    }
+
+    .storySummary[b-q5xycyfza0] {
+        width: 100%;
+    }
+
+    .abilitysummary[b-q5xycyfza0] {
+        margin-left: 0;
+    }
+
+    .textboxIcon[b-q5xycyfza0] {
+        margin-left: 0px;
+    }
+}

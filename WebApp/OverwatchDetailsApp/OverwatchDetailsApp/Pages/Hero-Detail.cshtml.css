@@ -1,0 +1,118 @@
+#detail {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heroSummary {
+    width: 55%;
+}
+
+.storySummary {
+    width: 40%;
+}
+
+.textboxIcon {
+  width: 550px;
+  height: 350px;
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.offsetimg {
+  padding: 20px;
+}
+
+.hpbarborder {
+  height: 30px;
+  width: 250px;
+  margin: 20px;
+  margin-top: 0px;
+  border: 1px solid black;
+  border-right: 0px;
+}
+
+.hpbarhealth {
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbarshield {
+  height: 100%;
+  background-color: aqua;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbararmor {
+  height: 100%;
+  background-color: orange;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.abilitysummary {
+  float: left;
+  margin: 20px;
+  margin-top: 0;
+  padding: 20px;
+  width: 550px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color: aqua;
+}
+
+.abilitysummaryicon
+{
+  max-width: 200px;
+}
+
+.center {
+  display: block;
+  margin:auto;
+}
+
+.commentbox {
+    margin: 20px;
+    margin-top: 0;
+    padding: 20px;
+    width: 80%;
+    color: white;
+    background-color: #606071;
+    margin-left: 10%;
+}
+
+.reviewdiv {
+    overflow: hidden;
+    width: 100%;
+    background-color: #3D3D49;
+    position:absolute;
+    left:0;
+}
+
+@media only screen and (max-width: 1200px) {
+    .heroSummary {
+        width: 100%;
+    }
+
+    .storySummary {
+        width: 100%;
+    }
+
+    .abilitysummary {
+        margin-left: 0;
+    }
+
+    .textboxIcon {
+        margin-left: 0px;
+    }
+}

@@ -1,0 +1,48 @@
+﻿@page
+@model RegisterModel
+@{
+}
+
+@section Scripts {
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.1.7/dist/sweetalert2.all.min.js" ></script>
+
+    <script>
+        let msg = $('#StatusMessage').val();
+        if (msg.length > 0) {
+            swal.fire(msg);
+        }
+    </script>
+}
+
+<div class="modal">
+
+    <form method="post" class="modal-content animate">
+        <div class="imgcontainer">
+            <img src="~/images/defaultpfp.jpg" alt="Avatar" style="width:20%;">
+        </div>
+
+        <div class="container">
+            <label asp-for="Username"></label>
+            <input b-593muupj5u asp-for="Username" type="text" placeholder="Enter Username" value="@Model.Username" required />
+            <span asp-validation-for="Username"></span>
+
+            <label asp-for ="Email"></label>
+            <input b-593muupj5u asp-for="Email" type="email" placeholder="Enter Email" value="@Model.Email" required />
+            <span asp-validation-for="Email"></span>
+
+            <label asp-for ="Password"></label>
+            <input b-593muupj5u asp-for="Password" type="password" placeholder="Enter Password" required />
+            <span asp-validation-for="Password"></span>
+
+            <label asp-for ="ConfirmPassword"></label>
+            <input b-593muupj5u asp-for="ConfirmPassword" type="password" placeholder="Enter Password Again" required />
+            <span asp-validation-for="ConfirmPassword"></span>
+
+            <div class="d-none">
+                <input asp-for="StatusMessage" value="@Model.StatusMessage" />
+            </div>
+
+            <button type="submit">Register</button>
+        </div>
+    </form>
+</div>

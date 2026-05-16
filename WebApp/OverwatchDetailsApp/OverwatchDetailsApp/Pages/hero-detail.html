@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.6.2/jquery.min.js"> </script>
+    <link rel="stylesheet" href="css/hero-detail.css">
+    <link rel="stylesheet" href="css/navbar.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script type="text/javascript">
+        function getData()
+        {
+            let params = new URLSearchParams(location.search);
+            let key = params.get('key');
+            console.log(key);
+            var link = 'https://overfast-api.tekrop.fr/heroes/'+key+'?locale=en-us';
+            console.log(link)
+
+            fetch(link)
+                .then(function (newresponse)
+                {
+                    return newresponse.json();
+                })
+                .then(function (newdata) {
+                    appendData(newdata);
+                })
+        }
+        function appendData(data) {
+            var totalpool = data.hitpoints.total / 25;
+
+            var hppool = data.hitpoints.health / 25;
+            var hppoolperc = hppool / totalpool * 100;
+
+            var shieldpool = data.hitpoints.shields / 25;
+            var shieldpoolperc = shieldpool / totalpool * 100;
+
+            var armorpool = data.hitpoints.armor / 25;
+            var armorpoolperc = armorpool / totalpool * 100;
+
+            console.log(totalpool)
+            for (let i = 0; i < shieldpool; i++) {
+                console.log("test");
+                var shields = "<div class='hpbarshield' style='width: calc(" + shieldpoolperc + "% / " + shieldpool + " - 1px)'>" + "</div>"
+                $(shields).appendTo(".hpbarborder");
+            }
+            for (let i = 0; i < armorpool; i++) {
+                console.log("test");
+                var armor = "<div class='hpbararmor' style='width: calc(" + armorpoolperc + "% / " + armorpool + " - 1px)'>" + "</div>"
+                $(armor).appendTo(".hpbarborder");
+            }
+            for (let i = 0; i < hppool; i++) {
+                console.log("test");
+                var hp = "<div class='hpbarhealth' style='width: calc(" + hppoolperc + "% / " + hppool + " - 1px)'>" + "</div>"
+                $(hp).appendTo(".hpbarborder");
+            }
+
+            var pfp = "<img class='offsetimg' src='" + data.portrait + "' >"
+            $(pfp).appendTo("#pfp");
+
+            var shortdesc = "<img src='" + data.abilities[3].icon + "' style='width:35%;float:right;'>" + 
+                            "<h1><b>" + data.name + "</b></h1>" + 
+                            "<h4><b><i>" + data.role + "</h4></b></i>" + 
+                            "<p>" + data.description + "</p>"
+            $(shortdesc).appendTo("#shortdesc")
+
+            for (let i = 0; i < data.abilities.length; i++) {
+                var ability = 
+                "<div class='abilitysummary'>" +
+                    "<div style='float: left; width: 40%'>" +
+                        "<img class='abilitysummaryicon center' src='" + data.abilities[i].icon + "' alt=''>" +
+                    "</div>" +
+                    "<div style='float: left; margin-left: 20px; width: 50%;'>" +
+                        "<h2>" +
+                            data.abilities[i].name +
+                        "</h2>" +
+                        "<h4>" +
+                            data.abilities[i].description +
+                        "</h4>" +
+                    "</div>" +
+                "</div>"
+                $(ability).appendTo("#ability");
+            }
+            
+            var storysummary = 
+                "<h4>" +
+                    data.story.summary +
+                "</h4>"
+            $(storysummary).appendTo("#storysummary");
+            console.log(data.story.summary);
+
+            for (let i = 0; i < data.story.chapters.length; i++) 
+            {
+                var chapter =
+                "<div>" +
+                    "<h2>" + data.story.chapters[i].title + "</h2>" +
+                    "<p>" + data.story.chapters[i].content +"</p>" +
+                "</div>"
+                $(chapter).appendTo("#storychapter");
+            }
+        }
+        
+    </script>
+</head>
+<body onload="getData()">
+    <nav class="topnav">
+        <div style="width: 80%; float: left;">
+            <a style="width: 25%;" class="active" href="heroes.html">Heroes</a>
+            <a style="width: 25%;" href="maps.html">Maps</a>
+            <a style="width: 25%;" href="search.html"> Search Players</a>
+            <a style="width: 25%;" href="#global_statistics">Global Statistics</a>
+        </div>
+        <div style="width: 20%; float: right ">
+            <a href="account.html" style="width: 100%;">Account</a>
+        </div>
+    </nav>
+    <br>
+    <br>
+    <br>
+    <div class="wrapper">
+        <div style="width: 50%; float:left;">
+            <div class="textboxIcon">
+                <div style="float: left; width: 55%">
+                    <div id="pfp">
+                        
+                    </div>
+                    <div>
+                        <div class="hpbarborder">
+
+                        </div>
+                    </div>
+                </div>
+                <div style="float: left; width: 40%" id="shortdesc">
+                    
+                </div>
+            </div>
+            <div id="ability" style="float:left;">
+            </div>
+        </div>
+        <div style="width: 40%; float:left;">
+            <div id="storychapter">
+                <div id="storysummary">
+                    <h1>Story</h1>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+</body>
+</html>

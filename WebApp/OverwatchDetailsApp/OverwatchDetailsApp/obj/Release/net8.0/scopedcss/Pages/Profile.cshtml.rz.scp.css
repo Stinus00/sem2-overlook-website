@@ -1,0 +1,93 @@
+.fullcard[b-6gduu42mmi] {
+    width: 100%;
+    height: 150px;
+    background-color: #0082e0;
+    position: absolute;
+    left: 0;
+    box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -webkit-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -moz-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    z-index: 5;
+}
+
+.namecard[b-6gduu42mmi] {
+    width: 55%;
+    height: 100%;
+    right: 0;
+    color: rgba(0, 0, 0, 0.8);
+    position:absolute;
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+    z-index: 10;
+}
+
+.avatar[b-6gduu42mmi] {
+    width: 110px;
+    border-radius: 30%;
+    margin: 20px;
+}
+
+.endorsement[b-6gduu42mmi] {
+    width: 70px;
+    margin: 35px;
+    margin-left: 0;
+}
+
+.infront[b-6gduu42mmi] {
+    position: absolute;
+    z-index: 20;
+}
+
+.information_card[b-6gduu42mmi] {
+    height: 70%;
+    width: 100%;
+    z-index -10;
+    position: absolute;
+    left: 0;
+    padding: 20px;
+    color: white;
+}
+
+.ranks_card[b-6gduu42mmi] {
+    background-color: rgb(59, 59, 66);
+    border-bottom: 4px solid black;
+    width: 525px;
+    height: 22%;
+    padding: 5px;
+    float: right;
+}
+
+.time_played[b-6gduu42mmi] {
+    background-color: rgb(59, 59, 66);
+    float: right;
+    height: 50%;
+    width: 525px;
+    border-bottom: 4px solid black;
+    position: absolute;
+    right: 20px;
+    top: 25%;
+    padding: 10px
+}
+
+.time_played p[b-6gduu42mmi] {
+    margin-bottom: 2px;
+}
+
+.win-lose-ratio[b-6gduu42mmi] {
+    border: 2px solid white;
+    width: 100px;
+    height: 20px;
+    background-color: red;
+}
+
+.win-ratio[b-6gduu42mmi] {
+    height: 100%;
+    background-color: greenyellow;
+}
+
+.placement_card[b-6gduu42mmi] {
+    float: left;
+    width: 50px;
+    margin: 5px;
+}

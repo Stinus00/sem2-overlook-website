@@ -1,0 +1,145 @@
+﻿@page
+@using PlayerDataLibrary
+@using PlayerDataLibrary.Hero_Data
+@using RanksLibrary
+@using RanksLibrary.Heroes
+@model ProfileModel
+@{
+    PlayerData data = Model.GetPlayerData();
+    HeroStats heroStats = Model.GetHeroStats();
+
+    ViewData["Title"] = $"{data.username} - Profile";
+
+    <body style="background-color: rgb(69, 69, 76);">
+        <div>
+            <div class="fullcard">
+                <div class="infront">
+                    <div style="float: left;">
+                        <img class="avatar" src="@data.avatar" alt="">
+                    </div>
+                    <div style="float: left; margin: 30px; margin-left: 0px; margin-top: 50px; height: 100%;"><h1 style="top: 45%;">@data.username</h1><i>@data.title</i></div>
+                    <div style="float: left; margin-top: 5px;">
+                        <img class="endorsement" src="@data.endorsement.frame" alt="">
+                    </div>
+                </div>
+
+                <div class="namecard" style="background-image: linear-gradient(to left, transparent, #0082e0), url('@data.namecard'); background-repeat: no-repeat;">
+            </div>
+        </div>
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+        <br />
+
+
+        <div class="information_card">
+            <div style="float: left;">
+                    @{
+                        List<HeroStat> list = Model.GetHeroListData(heroStats);
+                        HeroStat hero1 = list[0];
+                        int maxSeconds = hero1.time_played;
+                        for (int i = 0; i < 5; i++)
+                        {
+                            if(list.Count >= i+1)
+                            {
+                                TimeSpan result1 = TimeSpan.FromSeconds(list[i].time_played);
+                                string fromTimeSpan1 = result1.ToString("dd' days, 'hh' hours, 'mm' minutes'");
+                                int seconds = list[i].time_played;
+
+                                HeroDetails hero = Model.GetHeroDetails(list[i].name.ToLower())!;
+
+                                //Get the name of the item in the list without using GetType (Type is now HeroStat instead of name).
+                                //Or find another work around
+
+                                //HeroDetails hero = GetHeroDetails(list[i].GetType()..ToString());
+
+                                <div style='height: 70px;'>
+                                    <img style='width: 50px; float: left; margin: 10px;' src='@hero.portrait'>
+                                    @{
+                                        double percentage = Convert.ToDouble(seconds) / Convert.ToDouble(maxSeconds) * 100;
+                                        <div style="border: solid white 1px; height: 25px; width: 100px; float: left; margin-right: 10px; margin-top: 20px;">
+                                            <div style="background-color: lime; width: @percentage%; height: 100%;"></div>
+                                        </div>
+                                    }   
+                                    <p style='float:left; margin-top: 20px;'>@fromTimeSpan1</p>
+                                </div>
+                            }
+
+                        }
+                    }
+                </div>
+                <div class="ranks_card">
+
+                    @{
+                        Func<Ranked, object> RenderIcon =
+                        @<text>
+                            <div style="float: left; width: 125px;">
+                                <div class="placement_card">
+                                    <img style="margin: 5px" src="@item.role_icon" alt="">
+                                </div>
+                                <div style="float: left; position: relative;">
+                                    <img style="position:absolute; width: 50px;" src="@item.rank_icon" alt="">
+                                    <img style="position:absolute; width: 50px; margin-top: 45px; margin-left: 0.5px;" src="@item.tier_icon" alt="">
+                                </div>
+                            </div>
+                        </text>;
+                    }
+
+                    @{
+                        void GetCompetitive(CompDetail comp)
+                        {
+                            if (comp.tank != null)
+                                @RenderIcon(@comp.tank);
+
+                            if (comp.damage != null)
+                                @RenderIcon(@comp.damage);
+
+                            if (comp.support != null)
+                                @RenderIcon(@comp.support);
+
+                            if (comp.open != null)
+                                @RenderIcon(@comp.open);
+                        }
+                    }
+
+                    @if (data.competitive != null)
+                    {
+                        if (data.competitive.pc != null)
+                        {
+                            GetCompetitive(data.competitive.pc);
+                        }
+                        else
+                        {
+                            if (data.competitive.console != null)
+                            {
+                                GetCompetitive(data.competitive.console);
+                            }
+                            else
+                            {
+                                <br />
+                                <br />
+                            }
+                        }
+                    }
+                </div>
+            <div class="time_played">
+                @{
+                    TimeSpan result = TimeSpan.FromSeconds(heroStats.general.time_played);
+                    string fromTimeSpan = result.ToString("dd' days, 'hh' hours, 'mm' minutes'");
+                    <p>Time Played: @fromTimeSpan</p>
+                    <p>Games Played: @heroStats.general.games_played</p>
+                    <p>Games Won: @heroStats.general.games_won</p>
+                }
+                    
+                    <p>‎ </p>
+                    <p style="margin-bottom: 0;">Win-Loss Ratio: @heroStats.general.winrate %</p>
+                <div class="win-lose-ratio">
+                        <div class="win-ratio" style="width: @heroStats.general.winrate%;"></div>
+                </div>
+            </div>
+        </div>
+    </body>
+}

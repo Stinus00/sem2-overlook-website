@@ -1,0 +1,30 @@
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.deps.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.AssemblyInfo.cs
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\refint\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\ref\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\SharedLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\SharedLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.CopyComplete
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.deps.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\SharedLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Debug\net8.0\SharedLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.AssemblyInfo.cs
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.csproj.CopyComplete
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\refint\RanksLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Debug\net8.0\ref\RanksLibrary.dll

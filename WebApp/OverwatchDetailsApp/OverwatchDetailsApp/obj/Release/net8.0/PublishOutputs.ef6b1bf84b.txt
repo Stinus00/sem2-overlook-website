@@ -1,0 +1,11 @@
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\OverwatchDetailsApp.exe
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\appsettings.Development.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\appsettings.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\fileName.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\OverwatchDetailsApp.deps.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\OverwatchDetailsApp.runtimeconfig.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\OverwatchDetailsApp.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\Newtonsoft.Json.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\PubTmp\Out\RanksLibrary.pdb

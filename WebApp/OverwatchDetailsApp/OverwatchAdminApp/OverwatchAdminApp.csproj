@@ -1,0 +1,30 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\DatabaseLibrary\DatabaseAccessLayers.csproj" />
+    <ProjectReference Include="..\DBSharedLibrary\SharedLibrary.csproj" />
+    <ProjectReference Include="..\ManagersLibrary\ManagersLibrary.csproj" />
+    <ProjectReference Include="..\PlayerDataLibrary\PlayerAPILibrary.csproj" />
+    <ProjectReference Include="..\RanksLibrary\RanksAPILibrary.csproj" />
+    <ProjectReference Include="..\WinFormsControlLibrary\CustomComponents.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Compile Update="AddEditReview.cs">
+      <SubType>Form</SubType>
+    </Compile>
+  </ItemGroup>
+
+</Project>

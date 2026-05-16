@@ -1,0 +1,38 @@
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.deps.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.AssemblyInfo.cs
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\refint\UsersLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\ref\UsersLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseGetLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseInsertLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\SharedLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseGetLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\SharedLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseInsertLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.CopyComplete
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.deps.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\UsersLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseGetLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseInsertLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\SharedLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseGetLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\SharedLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\bin\Debug\net8.0\DatabaseInsertLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.AssemblyInfo.cs
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.csproj.CopyComplete
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\refint\UsersLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\UsersLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\UsersLibrary\obj\Debug\net8.0\ref\UsersLibrary.dll

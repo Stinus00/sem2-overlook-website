@@ -1,0 +1,47 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "SharedLibrary/1.0.0": {
+        "dependencies": {
+          "PlayerAPILibrary": "1.0.0",
+          "RanksAPILibrary": "1.0.0"
+        },
+        "runtime": {
+          "SharedLibrary.dll": {}
+        }
+      },
+      "PlayerAPILibrary/1.0.0": {
+        "runtime": {
+          "PlayerAPILibrary.dll": {}
+        }
+      },
+      "RanksAPILibrary/1.0.0": {
+        "runtime": {
+          "RanksAPILibrary.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "SharedLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "PlayerAPILibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "RanksAPILibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,14 @@
+﻿@page
+@model SearchModel
+@{
+    ViewData["Title"] = "Search";
+}
+<form method="get"> 
+    <div class="search-bar" id="search-bar">
+        <input type="hidden" name="handler" value="Search" />
+
+        <input asp-for="Search_Link" id="search" type="text" placeholder="Search Battletag.." />
+
+        <button b-7fw1aqi5em asp-page-handler="Search" type="submit" id="Submit"><i class="fa fa-search"></i></button>
+    </div>
+</form>

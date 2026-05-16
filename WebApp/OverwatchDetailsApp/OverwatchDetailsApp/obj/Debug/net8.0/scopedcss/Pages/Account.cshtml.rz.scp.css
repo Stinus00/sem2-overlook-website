@@ -1,0 +1,24 @@
+.midnav[b-th519z9vwz] {
+    overflow: hidden;
+    background-color: lightgrey;
+}
+
+    .midnav a[b-th519z9vwz] {
+        float: left;
+        margin-left: 100px;
+        display: block;
+        color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        border-bottom: 3px solid transparent;
+    }
+
+    .midnav a:hover[b-th519z9vwz] {
+        border-bottom: 3px solid red;
+    }
+
+    .midnav a.active[b-th519z9vwz] {
+        border-bottom: 3px solid red;
+    }

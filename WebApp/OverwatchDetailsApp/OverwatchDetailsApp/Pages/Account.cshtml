@@ -1,0 +1,113 @@
+﻿@page
+@using System.Drawing;
+@model OverwatchDetailsApp.Pages.AccountModel
+@{
+}
+<section style="position: absolute; left:0;width:100%;">
+    <nav class="midnav">
+        @if (Model.GetBattleTag() != "none")
+        {
+            <a b-th519z9vwz asp-page="Profile" asp-route-searchTag="@Model.GetBattleTag()">Overwatch Profile</a>
+        }
+        else
+        {
+            <a>No Battletag Added</a>
+        }
+        <a b-th519z9vwz class="active" asp-page="Account">Settings</a>
+        <a b-th519z9vwz asp-page="AccountReviews">Reviews</a>
+    </nav>
+    <div style ="position:relative; margin-left: 40px;">
+        <h1>Hello @Model.GetUsername()</h1>
+    </div>
+    <div style="float:right; width:20%">
+        @{
+            string button;
+        }
+        @if (Model.GetPFP() == null)
+        {
+            button = "Add PFP";
+            <img src='data:@Model.GetDefaultPFP()!.ContentType;base64,@(Html.Raw(Convert.ToBase64String(Model.ProfilePicture!.FileContents)))' alt=@Model.ProfilePicture!.FileDownloadName style="max-width:100%; max-height:20%;" />
+
+        }
+        else
+        {
+            button = "Change PFP";
+            <img src='data:@Model.GetPFP()!.ContentType;base64,@(Html.Raw(Convert.ToBase64String(Model.ProfilePicture!.FileContents)))' alt=@Model.ProfilePicture!.FileDownloadName style="max-width:100%; max-height:20%;" />
+        }
+
+        <form b-th519z9vwz method="post" enctype="multipart/form-data">
+            <div class="mb-3">
+                <label asp-for="ImageUpload" class="form-label"></label>
+                <input asp-for="ImageUpload" class="form-control" accept="image/png, image/gif, image/jpeg" />
+                <span asp-validation-for="ImageUpload"></span>
+            </div>
+            <button b-th519z9vwz type="submit" asp-page-handler="AddPFP" class="btn btn-outline-info">
+                @Html.Raw(button)
+            </button>
+        </form>
+    </div>
+    <div style="float:left">
+        <br />
+        <div style="float:left;">
+            @if (Model.ErrorCode != null)
+            {
+                <p style="color:red;">@Model.ErrorCode</p>
+            }
+            <h3>Change Email</h3>
+            <form b-th519z9vwz method="post" style="margin-left: 40px; width:180px;">
+                <div>
+                    Old Email: <input b-th519z9vwz asp-for="Email" type="email" />
+                    Password: <input b-th519z9vwz asp-for="Password" type="password" />
+                    New Email: <input b-th519z9vwz asp-for="NewEmail" type="email" />
+                    <button b-th519z9vwz type="submit" asp-page-handler="ChangeEmail" class="btn btn-outline-info">
+                        Change Email
+                    </button>
+                </div>
+            </form>
+        </div>
+        <br />
+        <div>
+            <h3>Change Password</h3>
+            <form b-th519z9vwz method="post" style="margin-left: 40px; width:180px;">
+                <div>
+                    Old Email: <input b-th519z9vwz asp-for="Email" type="email" />
+                    Password: <input b-th519z9vwz asp-for="Password" type="password" />
+                    New Password: <input b-th519z9vwz asp-for="NewPassword" type="password" />
+                    <button b-th519z9vwz type="submit" asp-page-handler="ChangePassword" class="btn btn-outline-info">
+                        Change Password
+                    </button>
+                </div>
+            </form>
+        </div>
+        <br />
+        <h3>Change Battletag</h3>
+        <form b-th519z9vwz method="post" style="margin-left: 40px; width:180px;">
+            <div>
+                <input asp-for="BattleTag" id="search" type="text" placeholder="Search Battletag.." />
+                <button b-th519z9vwz type="submit" asp-page-handler="AddBattleTag" class="btn btn-outline-info" id="btnGenerateWebName">
+                    Add Battlenet Account
+                </button>
+            </div>
+        </form>
+        <br />
+        <form b-th519z9vwz method="post" style="margin-left: 40px; width:180px;">
+            <div>
+                <button b-th519z9vwz type="submit" asp-page-handler="LogOut" class="btn btn-outline-info" id="btnGenerateWebName">
+                    Log Out
+                </button>
+            </div>
+        </form>
+    </div>
+    <div style="float:left; margin-left:2%">
+        <br />
+        <h3>Username: @Model.GetUsername()</h3> <br />
+        <h3>Email: @Model.GetEmail()</h3> <br />
+        <h3>BattleTag: @Model.GetBattleTag()</h3>
+    </div>
+
+</section>
+
+
+
+
+

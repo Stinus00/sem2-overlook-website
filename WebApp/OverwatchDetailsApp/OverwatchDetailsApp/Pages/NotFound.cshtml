@@ -1,0 +1,10 @@
+﻿@page
+@model NotFoundModel
+@{
+    ViewData["Title"] = "Error: 404";
+}
+
+<div class="error_code">
+    <p id="head">@Model.GetError()</p>
+    <a asp-page="Search" >Go back</a>
+</div>

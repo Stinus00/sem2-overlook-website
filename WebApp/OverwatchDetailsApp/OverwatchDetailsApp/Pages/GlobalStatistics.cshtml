@@ -1,0 +1,145 @@
+﻿@page
+@using PlayerDataLibrary
+@using PlayerDataLibrary.Hero_Data
+@using RanksLibrary
+@using RanksLibrary.Heroes
+@using System.Globalization;
+@model GlobalStatistics
+@{
+
+}
+<body style="background-color: rgb(69, 69, 76);">
+@{
+    HeroStats? heroStats = Model.GetHeroStats();
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+    <br />
+
+
+    <div class="information_card">
+        <div style="float: left;">
+            @{
+                int maxSeconds = Model.GetMaxTime();
+                List<string[]> list = Model.GetAllHeroesTime();
+                <p>Highest Playtime: </p>
+                <div>
+                @for (int i = 0; i < 5; i++)
+                {
+                    TimeSpan result1 = TimeSpan.FromSeconds(Convert.ToInt32(list[i][1]));
+                    string fromTimeSpan1 = result1.ToString("dd' days, 'hh' hours, 'mm' minutes'");
+                    int seconds = Convert.ToInt32(list[i][1]);
+
+                    HeroDetails hero = Model.GetHeroDetails(list[i][0]);
+
+                    //Get the name of the item in the list without using GetType (Type is now HeroStat instead of name).
+                    //Or find another work around
+
+                    //HeroDetails hero = GetHeroDetails(list[i].GetType()..ToString());
+
+                    <div style='height: 70px;'>
+                        <img style='width: 50px; float: left; margin: 10px;' src='@hero.portrait'>
+                        @{
+                            double percentage = Convert.ToDouble(seconds) / Convert.ToDouble(maxSeconds) * 100;
+                            <div style="border: solid white 1px; height: 25px; width: 100px; float: left; margin-right: 10px; margin-top: 20px;">
+                                <div style="background-color: lime; width: @percentage%; height: 100%;"></div>
+                            </div>
+                        }   
+                        <p style='float:left; margin-top: 20px;'>@percentage.ToString("0.00")%</p>
+                    </div>
+                }
+                </div>
+            }
+        </div>
+        <div style="float: left; margin-left: 2%;">
+            @{
+                    List<string[]> list2 = Model.GetAllHeroesWinrate();
+                <p>Highest Winrate: </p>
+                <div>
+                    @for (int i = 0; i < 5; i++)
+                    {
+                        double winrate = Convert.ToDouble(list2[i][1]);
+
+                        HeroDetails hero = Model.GetHeroDetails(list2[i][0]);
+
+                        //Get the name of the item in the list without using GetType (Type is now HeroStat instead of name).
+                        //Or find another work around
+
+                        //HeroDetails hero = GetHeroDetails(list[i].GetType()..ToString());
+
+                        <div style='height: 70px;'>
+                            <img style='width: 50px; float: left; margin: 10px;' src='@hero.portrait'>
+                            @{
+                                double percentage = Convert.ToDouble(winrate);
+                                <div style="border: solid white 1px; height: 25px; width: 100px; float: left; margin-right: 10px; margin-top: 20px;">
+                                    <div style="background-color: lime; width: @percentage%; height: 100%;"></div>
+                                </div>
+                            }
+                            <p style='float:left; margin-top: 20px;'>@percentage.ToString("0.00")%</p>
+                        </div>
+                    }
+                </div>
+            }
+        </div>
+        <div style="float:left; margin-left: 2%;">
+                <div style='height: 70px;'>
+                    <p>Total Time Played:</p>
+                    @{
+                        TimeSpan diff = TimeSpan.FromSeconds( Model.GetMaxTime() );
+                        string answer = string.Format(
+                        CultureInfo.CurrentCulture,
+                        "{0} years, {1:D2} months, {2:D2} days, {3:D2} hours, {4:D2} minutes, {5:d2} seconds",
+                        diff.Days / 365,
+                        (diff.Days - (diff.Days / 365) * 365) / 30,
+                        (diff.Days - (diff.Days / 365) * 365) - ((diff.Days - (diff.Days / 365) * 365) / 30) * 30,
+                        diff.Hours,
+                        diff.Minutes,
+                        diff.Seconds);
+
+                        // string answer = string.Format("{0:D3} years, {1:D2} months, {2:D2}d, {3:D2}h, {4:D2}m, {5:D2}s",
+                        // t.Days,
+                        // t.Hours,
+                        // t.Minutes,
+                        // t.Seconds);
+                        <p>@answer</p>
+                    }
+                    
+                </div>
+        </div>
+    @{
+        // <div style="float:left; margin-left: 2%;">
+        // @{
+        //         <p>Top 5 Most Time Played:</p>
+        //         Dictionary<string, int> results = Model.GetPlayerMaxTime();
+        //         for (int i = 0; i < 5; i++)
+        //         {
+        //             string maxKey = results.MaxBy(kvp => kvp.Value).Key;
+        //             int maxTime = results.MaxBy(kvp => kvp.Value).Value;
+        //             TimeSpan t = TimeSpan.FromSeconds(maxTime);
+        //                 string maxanswer = string.Format(
+        //                 CultureInfo.CurrentCulture,
+        //                 "{0} years, {1:D2} months, {2:D2} days, {3:D2} hours, {4:D2} minutes, {5:d2} seconds",
+        //                 t.Days / 365,
+        //                 (t.Days - (t.Days / 365) * 365) / 30,
+        //                 (t.Days - (t.Days / 365) * 365) - ((t.Days - (t.Days / 365) * 365) / 30) * 30,
+        //                 t.Hours,
+        //                 t.Minutes,
+        //                 t.Seconds);
+
+        //                 // string answer = string.Format("{0:D3} years, {1:D2} months, {2:D2}d, {3:D2}h, {4:D2}m, {5:D2}s",
+        //                 // t.Days,
+        //                 // t.Hours,
+        //                 // t.Minutes,
+        //                 // t.Seconds);
+        //                 <p>@maxKey.Replace('-', '#'), @maxanswer</p>
+        //             results.Remove(maxKey);
+        //         }
+        // }
+        // </div>
+    }
+    </div>
+}
+</body>

@@ -1,0 +1,15 @@
+.error_code {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    text-align:center;
+}
+
+.error_code #head {
+    font-size: 50px;
+}
+
+::deep a {
+    font-size: 30px;
+}

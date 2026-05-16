@@ -1,0 +1,158 @@
+﻿@page
+@using RanksLibrary
+@using RanksLibrary.Heroes
+@using SharedLibrary.Models
+@model HeroDetailModel
+@{
+    ViewData["Title"] = "Hero Detail";
+}
+@{
+    HeroDetails data = Model.GetDataFromLink();
+
+    double totalpool = data.hitpoints.total / 25;
+
+    double hppool = data.hitpoints.health / 25;
+    double hppoolperc = hppool / totalpool * 100;
+
+    double shieldpool = data.hitpoints.shields / 25;
+    double shieldpoolperc = shieldpool / totalpool * 100;
+
+    double armorpool = data.hitpoints.armor / 25;
+    double armorpoolperc = armorpool / totalpool * 100;
+
+    ViewData["Title"] = $"{data.name} - Details";
+
+    <div id="detail">
+        <div class="heroSummary">
+            <div class="textboxIcon">
+                <div style="float: left; width: 55%">
+                    <div  id="pfp">
+                        <img class='offsetimg' src="@data.portrait">
+                    </div>
+                    <div>
+                        <div class="hpbarborder">
+                            @for (int i = 0; i < shieldpool; i++)
+                            {
+                                <div class='hpbarshield' style='width: calc(@shieldpoolperc% / @shieldpool)'></div>
+                            }
+                            @for (int i = 0; i < armorpool; i++)
+                            {
+                                <div class='hpbararmor' style='width: calc(@armorpoolperc% / @armorpool)'></div>
+                            }
+                            @for (int i = 0; i < hppool; i++)
+                            {
+                                <div class='hpbarhealth' style='width: calc(@hppoolperc% / @hppool)'></div>
+                            }
+                        </div>
+                    </div>
+                </div>
+                <div style="float: left; width: 40%; margin-top: 20px;" id="shortdesc">
+                        <h1><b>@data.name</b></h1>
+                        <h5 style="text-transform: capitalize;"><b><i>@data.role</i></b></h5>
+                        <p>@data.description</p>
+                
+                </div>
+            </div>
+            <div id="ability" style="">
+            @for (int i = 0; i < data.abilities.Count; i++)
+            {
+                <div class='abilitysummary'>
+                    <div style='float: left; width: 40%'>
+                        <img class='abilitysummaryicon center' src='@data.abilities[i].icon' alt=''>
+                    </div>
+                    <div style='float: left; margin-left: 20px; width: 50%;'> 
+                        <h2> 
+                            @data.abilities[i].name 
+                        </h2> 
+                        <h6> 
+                            @data.abilities[i].description 
+                        </h6> 
+                    </div> 
+                </div>
+            }
+            </div>
+        </div>
+        <div class="storySummary"; style="margin-top: 10px; color:white">
+            <div id="storychapter">
+                <div id="storysummary">                
+                    <h1>Story</h1>
+                    <p b-q5xycyfza0 style="font-size: 15px;">
+                        <i>@data.story.summary</i>
+                    </p>
+
+                    @for (int i = 0; i < data.story.chapters.Count; i++)
+                    {
+                        <div>
+                            <h2>@data.story.chapters[i].title</h2>
+                            <p>@data.story.chapters[i].content</p>
+                        </div>
+                    }
+                </div>           
+            </div>        
+        </div>
+    </div>
+    <section class="reviewdiv"; style="width: 100%;">
+        <hr style="width:100%; color:white;"/>
+        <div style="margin-left: 10%; color:white;">
+            <form method="post">
+                @if (Model.ErrorCode != null)
+                {
+                    string error = Model.ErrorCode.Replace("\n", "<br />");
+                    <p style="color:red;">@Html.Raw(error)</p>
+                }
+                <label for="Title">Title</label>
+                <br />
+                <input id="Title" type="text" asp-for="Title" style="color:black"/>
+                <br />
+                <br />
+                <label for="description">Description</label>
+                <br />
+                <textarea id="description" b-q5xycyfza0 cols="50" rows="5" asp-for="Description"></textarea>
+                <br>
+                <button b-q5xycyfza0 type="submit" asp-page-handler="AddReview" asp-route-key="@Model.GetKey()" class="btn btn-light btn-outline-primary">
+                    Submit Comment
+                </button>
+            </form>
+        </div>
+        <div>
+            <div>
+                <br />
+                @{
+                    int e = 0;
+                }
+                @foreach (Review review in Model.GetReviewsList())
+                {
+                    string desc = review.GetInfo()[2].Replace("\n", "<br />");
+                    <div class="commentbox">
+
+                        <p><img src='data:@review.GetPFP().FileContentType;base64,@(Html.Raw(Convert.ToBase64String(review.GetPFP().Data)))' alt=@review.GetPFP().FileName style="height:20px; width:20px; border-radius: 50%;" /> @review.GetInfo()[3] - @review.GetInfo()[6]</p>
+                        <h3>@review.GetInfo()[1]</h3>
+                        <p>@Html.Raw(desc)</p>
+                        @if (review.GetInfo()[3] == Model.GetUserName())
+                        {
+                            <form method="post">
+                                <button b-q5xycyfza0 type="submit" asp-page-handler="RemoveReview" asp-route-key="@Model.GetKey()" class="btn btn-light btn-outline-danger ">
+                                    Remove Comment
+                                </button>
+                                <input type="hidden" name="id" value="@review.GetInfo()[0]" />
+                            </form>
+                        }
+                </div>
+                <br />
+                e++;
+                }
+                @{
+                    if(e == 0)
+                    {
+                        <div class="commentbox">
+                            <h3>No Comments</h3>
+                            <p>There are no comments yet</p>
+                            <p>Will you be the first?</p>
+                        </div>
+                        <br />
+                    }
+                }
+            </div>
+        </div>
+    </section>
+}

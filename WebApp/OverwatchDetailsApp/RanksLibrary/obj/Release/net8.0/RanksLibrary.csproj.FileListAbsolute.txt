@@ -1,0 +1,11 @@
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Release\net8.0\RanksLibrary.deps.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Release\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\bin\Release\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.AssemblyInfo.cs
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\refint\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\RanksLibrary\obj\Release\net8.0\ref\RanksLibrary.dll

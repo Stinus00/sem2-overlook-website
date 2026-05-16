@@ -1,0 +1,28 @@
+.search-bar[b-7fw1aqi5em] {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    background-color: aqua;
+    width: 80%;
+    height: 100px;
+    border: 2px solid black;
+}
+  
+[b-7fw1aqi5em] input[type=text] {
+    height: calc(100%);
+    width: calc(90%);
+    border: none;
+    font-size: large;
+    padding: 20px;
+}
+
+.search-bar button[b-7fw1aqi5em] {
+    float: right;
+    height: calc(100%);
+    width: calc(10%);
+    border: none;
+}
+
+.search-bar button:hover[b-7fw1aqi5em] {
+    background-color: #ccc;
+}

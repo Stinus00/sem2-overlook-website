@@ -1,0 +1,860 @@
+/* _content/OverwatchDetailsApp/Pages/Account.cshtml.rz.scp.css */
+.midnav[b-th519z9vwz] {
+    overflow: hidden;
+    background-color: lightgrey;
+}
+
+    .midnav a[b-th519z9vwz] {
+        float: left;
+        margin-left: 100px;
+        display: block;
+        color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        border-bottom: 3px solid transparent;
+    }
+
+    .midnav a:hover[b-th519z9vwz] {
+        border-bottom: 3px solid red;
+    }
+
+    .midnav a.active[b-th519z9vwz] {
+        border-bottom: 3px solid red;
+    }
+/* _content/OverwatchDetailsApp/Pages/AccountReviews.cshtml.rz.scp.css */
+.midnav[b-854msbi9t0] {
+    overflow: hidden;
+    background-color: lightgrey;
+}
+
+    .midnav a[b-854msbi9t0] {
+        float: left;
+        margin-left: 100px;
+        display: block;
+        color: black;
+        text-align: center;
+        padding: 14px 16px;
+        text-decoration: none;
+        font-size: 17px;
+        border-bottom: 3px solid transparent;
+    }
+
+    .midnav a:hover[b-854msbi9t0] {
+        border-bottom: 3px solid red;
+    }
+
+    .midnav a.active[b-854msbi9t0] {
+        border-bottom: 3px solid red;
+    }
+
+/*#reviews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}*/
+
+.commentbox[b-854msbi9t0] {
+    margin: 20px;
+    margin-top: 0;
+    padding: 20px;
+    width: 80%;
+    color: white;
+    background-color: #606071;
+    margin-left: 10%;
+}
+
+.reviewdiv[b-854msbi9t0] {
+    overflow: hidden;
+    width: 100%;
+    background-color: #3D3D49;
+    position: absolute;
+    left: 0;
+}
+/* _content/OverwatchDetailsApp/Pages/GlobalStatistics.cshtml.rz.scp.css */
+.fullcard[b-hcuoc3vwn7] {
+    width: 100%;
+    height: 150px;
+    background-color: #0082e0;
+    position: absolute;
+    left: 0;
+    box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -webkit-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -moz-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    z-index: 5;
+}
+
+.namecard[b-hcuoc3vwn7] {
+    width: 55%;
+    height: 100%;
+    right: 0;
+    color: rgba(0, 0, 0, 0.8);
+    position:absolute;
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+    z-index: 10;
+}
+
+.avatar[b-hcuoc3vwn7] {
+    width: 110px;
+    border-radius: 30%;
+    margin: 20px;
+}
+
+.endorsement[b-hcuoc3vwn7] {
+    width: 70px;
+    margin: 35px;
+    margin-left: 0;
+}
+
+.infront[b-hcuoc3vwn7] {
+    position: absolute;
+    z-index: 20;
+}
+
+.information_card[b-hcuoc3vwn7] {
+    height: 70%;
+    width: 100%;
+    z-index -10;
+    position: absolute;
+    left: 0;
+    padding: 20px;
+    color: white;
+}
+
+.ranks_card[b-hcuoc3vwn7] {
+    background-color: rgb(59, 59, 66);
+    border-bottom: 4px solid black;
+    width: 525px;
+    height: 22%;
+    padding: 5px;
+    float: right;
+}
+
+.time_played[b-hcuoc3vwn7] {
+    background-color: rgb(59, 59, 66);
+    float: right;
+    height: 50%;
+    width: 525px;
+    border-bottom: 4px solid black;
+    position: absolute;
+    right: 20px;
+    top: 25%;
+    padding: 10px
+}
+
+.time_played p[b-hcuoc3vwn7] {
+    margin-bottom: 2px;
+}
+
+.win-lose-ratio[b-hcuoc3vwn7] {
+    border: 2px solid white;
+    width: 100px;
+    height: 20px;
+    background-color: red;
+}
+
+.win-ratio[b-hcuoc3vwn7] {
+    height: 100%;
+    background-color: greenyellow;
+}
+
+.placement_card[b-hcuoc3vwn7] {
+    float: left;
+    width: 50px;
+    margin: 5px;
+}
+/* _content/OverwatchDetailsApp/Pages/Hero-Detail.cshtml.rz.scp.css */
+#detail[b-q5xycyfza0] {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.heroSummary[b-q5xycyfza0] {
+    width: 55%;
+}
+
+.storySummary[b-q5xycyfza0] {
+    width: 40%;
+}
+
+.textboxIcon[b-q5xycyfza0] {
+  width: 550px;
+  height: 350px;
+  margin: 20px;
+  padding: 10px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.offsetimg[b-q5xycyfza0] {
+  padding: 20px;
+}
+
+.hpbarborder[b-q5xycyfza0] {
+  height: 30px;
+  width: 250px;
+  margin: 20px;
+  margin-top: 0px;
+  border: 1px solid black;
+  border-right: 0px;
+}
+
+.hpbarhealth[b-q5xycyfza0] {
+  height: 100%;
+  background-color: white;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbarshield[b-q5xycyfza0] {
+  height: 100%;
+  background-color: aqua;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.hpbararmor[b-q5xycyfza0] {
+  height: 100%;
+  background-color: orange;
+  border-right: 1px solid black;
+  float: left;
+}
+
+.abilitysummary[b-q5xycyfza0] {
+  float: left;
+  margin: 20px;
+  margin-top: 0;
+  padding: 20px;
+  width: 550px;
+  border: 2px solid black;
+  color: black;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color: aqua;
+}
+
+.abilitysummaryicon[b-q5xycyfza0]
+{
+  max-width: 200px;
+}
+
+.center[b-q5xycyfza0] {
+  display: block;
+  margin:auto;
+}
+
+.commentbox[b-q5xycyfza0] {
+    margin: 20px;
+    margin-top: 0;
+    padding: 20px;
+    width: 80%;
+    color: white;
+    background-color: #606071;
+    margin-left: 10%;
+}
+
+.reviewdiv[b-q5xycyfza0] {
+    overflow: hidden;
+    width: 100%;
+    background-color: #3D3D49;
+    position:absolute;
+    left:0;
+}
+
+@media only screen and (max-width: 1200px) {
+    .heroSummary[b-q5xycyfza0] {
+        width: 100%;
+    }
+
+    .storySummary[b-q5xycyfza0] {
+        width: 100%;
+    }
+
+    .abilitysummary[b-q5xycyfza0] {
+        margin-left: 0;
+    }
+
+    .textboxIcon[b-q5xycyfza0] {
+        margin-left: 0px;
+    }
+}
+/* _content/OverwatchDetailsApp/Pages/Heroes.cshtml.rz.scp.css */
+#heroes[b-uuvw0u146z] {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero_card[b-uuvw0u146z] {
+  width: 525px;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  color: black;
+  float: left;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.hero_card h4[b-uuvw0u146z] {
+  text-transform: capitalize;
+}
+
+.hero_card:hover[b-uuvw0u146z]{
+  background-image: linear-gradient(rgb(114, 186, 255), rgb(7, 144, 246));
+  background-color: rgb(94, 194, 245);
+}
+
+.icon_background[b-uuvw0u146z] {
+  background-color:grey; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 250px;
+}
+/* _content/OverwatchDetailsApp/Pages/Login.cshtml.rz.scp.css */
+/* Full-width input fields */
+input[type=text][b-yqs6na7k7j], input[type=password][b-yqs6na7k7j] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button[b-yqs6na7k7j] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+    button:hover[b-yqs6na7k7j] {
+        opacity: 0.8;
+    }
+
+/* Extra styles for the cancel button */
+.cancelbtn[b-yqs6na7k7j] {
+    width: auto;
+    padding: 10px 18px;
+    background-color: #f44336;
+}
+
+/* Center the image and position the close button */
+.imgcontainer[b-yqs6na7k7j] {
+    text-align: center;
+    margin: 24px 0 12px 0;
+    position: relative;
+}
+
+
+.container[b-yqs6na7k7j] {
+    padding: 16px;
+}
+
+span.psw[b-yqs6na7k7j] {
+    float: right;
+}
+
+span.noac[b-yqs6na7k7j] {
+    float: right;
+}
+
+/* The Modal (background) */
+.modal[b-yqs6na7k7j] {
+    display: contents;
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    padding-top: 60px;
+}
+
+/* Modal Content/Box */
+.modal-content[b-yqs6na7k7j] {
+    background-color: #fefefe;
+    margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+}
+
+
+
+@-webkit-keyframes animatezoom {
+    from {
+        -webkit-transform: scale(0)
+    }
+
+    to {
+        -webkit-transform: scale(1)
+    }
+}
+
+@keyframes animatezoom-b-yqs6na7k7j {
+    from {
+        transform: scale(0)
+    }
+
+    to {
+        transform: scale(1)
+    }
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+    span.psw[b-yqs6na7k7j] {
+        display: block;
+        float: none;
+    }
+
+    .cancelbtn[b-yqs6na7k7j] {
+        width: 100%;
+    }
+}
+/* _content/OverwatchDetailsApp/Pages/Maps.cshtml.rz.scp.css */
+#maps[b-le89xhrztr] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .map_card[b-le89xhrztr] {
+    width: 525px;
+    height: 300px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    float: left;
+    color: rgba(0, 0, 0, 0.8);
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+  }
+  
+  .map_card h4[b-le89xhrztr] {
+    text-transform: capitalize;
+  }
+  
+  .map_card:hover[b-le89xhrztr]{
+    background-color: #f2f2f2;
+  }
+/* _content/OverwatchDetailsApp/Pages/NotFound.cshtml.rz.scp.css */
+.error_code[b-jbnvgmr382] {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    text-align:center;
+}
+
+.error_code #head[b-jbnvgmr382] {
+    font-size: 50px;
+}
+
+[b-jbnvgmr382] a {
+    font-size: 30px;
+}
+/* _content/OverwatchDetailsApp/Pages/Profile.cshtml.rz.scp.css */
+.fullcard[b-6gduu42mmi] {
+    width: 100%;
+    height: 150px;
+    background-color: #0082e0;
+    position: absolute;
+    left: 0;
+    box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -webkit-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    -moz-box-shadow: 1px 2px 5px 3px rgba(0,0,0,0.54);
+    z-index: 5;
+}
+
+.namecard[b-6gduu42mmi] {
+    width: 55%;
+    height: 100%;
+    right: 0;
+    color: rgba(0, 0, 0, 0.8);
+    position:absolute;
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+    z-index: 10;
+}
+
+.avatar[b-6gduu42mmi] {
+    width: 110px;
+    border-radius: 30%;
+    margin: 20px;
+}
+
+.endorsement[b-6gduu42mmi] {
+    width: 70px;
+    margin: 35px;
+    margin-left: 0;
+}
+
+.infront[b-6gduu42mmi] {
+    position: absolute;
+    z-index: 20;
+}
+
+.information_card[b-6gduu42mmi] {
+    height: 70%;
+    width: 100%;
+    z-index -10;
+    position: absolute;
+    left: 0;
+    padding: 20px;
+    color: white;
+}
+
+.ranks_card[b-6gduu42mmi] {
+    background-color: rgb(59, 59, 66);
+    border-bottom: 4px solid black;
+    width: 525px;
+    height: 22%;
+    padding: 5px;
+    float: right;
+}
+
+.time_played[b-6gduu42mmi] {
+    background-color: rgb(59, 59, 66);
+    float: right;
+    height: 50%;
+    width: 525px;
+    border-bottom: 4px solid black;
+    position: absolute;
+    right: 20px;
+    top: 25%;
+    padding: 10px
+}
+
+.time_played p[b-6gduu42mmi] {
+    margin-bottom: 2px;
+}
+
+.win-lose-ratio[b-6gduu42mmi] {
+    border: 2px solid white;
+    width: 100px;
+    height: 20px;
+    background-color: red;
+}
+
+.win-ratio[b-6gduu42mmi] {
+    height: 100%;
+    background-color: greenyellow;
+}
+
+.placement_card[b-6gduu42mmi] {
+    float: left;
+    width: 50px;
+    margin: 5px;
+}
+/* _content/OverwatchDetailsApp/Pages/ProfileSearch.cshtml.rz.scp.css */
+#players[b-bkj3ctt125] {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.player_card[b-bkj3ctt125] {
+  width: 525px;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  color: black;
+  float: left;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.player_card h4[b-bkj3ctt125] {
+  text-transform: capitalize;
+}
+
+.player_card:hover[b-bkj3ctt125]{
+  background-image: linear-gradient(rgb(114, 186, 255), rgb(7, 144, 246));
+  background-color: rgb(94, 194, 245);
+}
+
+.icon_background[b-bkj3ctt125] {
+  background-color:grey; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 250px;
+}
+
+.error_code[b-bkj3ctt125] {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.error_code #head[b-bkj3ctt125] {
+    font-size: 50px;
+}
+
+[b-bkj3ctt125] a {
+    font-size: 30px;
+}
+/* _content/OverwatchDetailsApp/Pages/Register.cshtml.rz.scp.css */
+/* Full-width input fields */
+input[type=text][b-593muupj5u], input[type=password][b-593muupj5u], input[type=email][b-593muupj5u] {
+    width: 100%;
+    padding: 12px 20px;
+    margin: 8px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* Set a style for all buttons */
+button[b-593muupj5u] {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+}
+
+    button:hover[b-593muupj5u] {
+        opacity: 0.8;
+    }
+
+/* Extra styles for the cancel button */
+.cancelbtn[b-593muupj5u] {
+    width: auto;
+    padding: 10px 18px;
+    background-color: #f44336;
+}
+
+/* Center the image and position the close button */
+.imgcontainer[b-593muupj5u] {
+    text-align: center;
+    margin: 24px 0 12px 0;
+    position: relative;
+}
+
+
+.container[b-593muupj5u] {
+    padding: 16px;
+}
+
+span.psw[b-593muupj5u] {
+    float: right;
+}
+
+span.noac[b-593muupj5u] {
+    float: right;
+}
+
+/* The Modal (background) */
+.modal[b-593muupj5u] {
+    display: contents;
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    overflow: auto; /* Enable scroll if needed */
+    background-color: rgb(0,0,0); /* Fallback color */
+    background-color: rgba(0,0,0,0.4); /* Black w/ opacity */
+    padding-top: 60px;
+}
+
+/* Modal Content/Box */
+.modal-content[b-593muupj5u] {
+    background-color: #fefefe;
+    margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+}
+
+
+
+@-webkit-keyframes animatezoom {
+    from {
+        -webkit-transform: scale(0)
+    }
+
+    to {
+        -webkit-transform: scale(1)
+    }
+}
+
+@keyframes animatezoom-b-593muupj5u {
+    from {
+        transform: scale(0)
+    }
+
+    to {
+        transform: scale(1)
+    }
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 300px) {
+    span.psw[b-593muupj5u] {
+        display: block;
+        float: none;
+    }
+
+    .cancelbtn[b-593muupj5u] {
+        width: 100%;
+    }
+}
+/* _content/OverwatchDetailsApp/Pages/Search.cshtml.rz.scp.css */
+.search-bar[b-7fw1aqi5em] {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    background-color: aqua;
+    width: 80%;
+    height: 100px;
+    border: 2px solid black;
+}
+  
+[b-7fw1aqi5em] input[type=text] {
+    height: calc(100%);
+    width: calc(90%);
+    border: none;
+    font-size: large;
+    padding: 20px;
+}
+
+.search-bar button[b-7fw1aqi5em] {
+    float: right;
+    height: calc(100%);
+    width: calc(10%);
+    border: none;
+}
+
+.search-bar button:hover[b-7fw1aqi5em] {
+    background-color: #ccc;
+}
+/* _content/OverwatchDetailsApp/Pages/Shared/_Layout.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-qdw0z5kr0n] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+.topnav[b-qdw0z5kr0n] {
+    width: 100%;
+}
+
+a[b-qdw0z5kr0n] {
+  color: #0077cc;
+}
+
+.btn-primary[b-qdw0z5kr0n] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-qdw0z5kr0n], .nav-pills .show > .nav-link[b-qdw0z5kr0n] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-qdw0z5kr0n] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-qdw0z5kr0n] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-qdw0z5kr0n] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-qdw0z5kr0n] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-qdw0z5kr0n] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}
+/* _content/OverwatchDetailsApp/Pages/Shared/_LayoutDetails.cshtml.rz.scp.css */
+/* Please see documentation at https://learn.microsoft.com/aspnet/core/client-side/bundling-and-minification
+for details on configuring this project to bundle and minify static web assets. */
+
+a.navbar-brand[b-mdhcs1va5o] {
+  white-space: normal;
+  text-align: center;
+  word-break: break-all;
+}
+
+.topnav[b-mdhcs1va5o] {
+    width: 100%;
+}
+
+a[b-mdhcs1va5o] {
+  color: #0077cc;
+}
+
+.btn-primary[b-mdhcs1va5o] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.nav-pills .nav-link.active[b-mdhcs1va5o], .nav-pills .show > .nav-link[b-mdhcs1va5o] {
+  color: #fff;
+  background-color: #1b6ec2;
+  border-color: #1861ac;
+}
+
+.border-top[b-mdhcs1va5o] {
+  border-top: 1px solid #e5e5e5;
+}
+.border-bottom[b-mdhcs1va5o] {
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.box-shadow[b-mdhcs1va5o] {
+  box-shadow: 0 .25rem .75rem rgba(0, 0, 0, .05);
+}
+
+button.accept-policy[b-mdhcs1va5o] {
+  font-size: 1rem;
+  line-height: inherit;
+}
+
+.footer[b-mdhcs1va5o] {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  white-space: nowrap;
+  line-height: 60px;
+}

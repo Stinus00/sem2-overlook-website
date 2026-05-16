@@ -1,0 +1,33 @@
+#heroes {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero_card {
+  width: 550px;
+  height: 300px;
+  margin: 20px;
+  padding: 20px;
+  border: 1px solid black;
+  color: black;
+  float: left;
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.hero_card h4 {
+  text-transform: capitalize;
+}
+
+.hero_card:hover{
+  background-color: rgb(94, 194, 245);
+}
+
+.icon_background {
+  background-color:grey; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 250px;
+}

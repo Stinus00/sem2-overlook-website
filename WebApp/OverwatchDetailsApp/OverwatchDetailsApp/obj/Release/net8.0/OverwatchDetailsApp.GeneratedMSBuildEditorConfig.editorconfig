@@ -1,0 +1,103 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = OverwatchDetailsApp
+build_property.RootNamespace = OverwatchDetailsApp
+build_property.ProjectDir = \\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = \\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp
+build_property._RazorSourceGeneratorDebug = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Contact.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ29udGFjdC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Account.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-th519z9vwz
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/AccountReviews.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFJldmlld3MuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-854msbi9t0
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/GlobalStatistics.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcR2xvYmFsU3RhdGlzdGljcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-hcuoc3vwn7
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Hero-Detail.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSGVyby1EZXRhaWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-q5xycyfza0
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Heroes.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSGVyb2VzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-uuvw0u146z
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Login.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTG9naW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-yqs6na7k7j
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Maps.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTWFwcy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-le89xhrztr
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/NotFound.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTm90Rm91bmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-jbnvgmr382
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Profile.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZmlsZS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-6gduu42mmi
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/ProfileSearch.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJvZmlsZVNlYXJjaC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = b-bkj3ctt125
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Register.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVnaXN0ZXIuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-593muupj5u
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Search.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2VhcmNoLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-7fw1aqi5em
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-qdw0z5kr0n
+
+[//Mac/Home/Documents/GitHub/sem2-individual-assignment/WebApp/OverwatchDetailsApp/OverwatchDetailsApp/Pages/Shared/_LayoutDetails.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXREZXRhaWxzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = b-mdhcs1va5o

@@ -1,0 +1,8 @@
+.search-bar {
+    position: absolute;
+    top: 50%;
+    left: 10%;
+    background-color: aqua;
+    width: 80%;
+    height: 100px;
+}

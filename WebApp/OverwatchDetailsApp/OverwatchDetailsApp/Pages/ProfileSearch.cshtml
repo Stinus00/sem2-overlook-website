@@ -1,0 +1,29 @@
+﻿@page
+@using RanksLibrary
+@model ProfileSearchModel
+@{
+    ViewData["Title"] = "[Insert searchquery] - Search";
+}
+<div id="players">
+    @if (Model.GetDataFromLink().total == 0)
+    {
+        <div b-bkj3ctt125 class="error_code">
+            <p b-bkj3ctt125 id="head">No Results found</p>
+            <a href="Search">Go back</a>
+        </div>
+    // FIX THIS :)
+    }
+    <div style="text-align: center; width: 100%;"><p>@Model.GetDataFromLink().total results found.</p></div>
+    @foreach (Result result in @Model.GetDataFromLink().results)
+    {
+        <a b-bkj3ctt125 class="player_card" asp-page="Profile" asp-route-searchTag="@result.player_id">
+            <div style="width: 30%;padding:20px;float:left;">
+                <img src="@result.avatar"> 
+            </div> 
+            <div style="width:60%;padding:20px;float:left;">
+                <h2><b>@result.name</b></h2> 
+                <h5 style="text-transform: capitalize;"><b><i>@result.title</i></b></h5> 
+            </div> 
+        </a>
+    }
+</div>

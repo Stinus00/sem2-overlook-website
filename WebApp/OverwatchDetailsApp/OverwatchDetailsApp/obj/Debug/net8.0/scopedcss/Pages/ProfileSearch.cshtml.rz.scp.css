@@ -1,0 +1,51 @@
+#players[b-bkj3ctt125] {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.player_card[b-bkj3ctt125] {
+  width: 525px;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  border-radius: 10px;
+  color: black;
+  float: left;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.player_card h4[b-bkj3ctt125] {
+  text-transform: capitalize;
+}
+
+.player_card:hover[b-bkj3ctt125]{
+  background-image: linear-gradient(rgb(114, 186, 255), rgb(7, 144, 246));
+  background-color: rgb(94, 194, 245);
+}
+
+.icon_background[b-bkj3ctt125] {
+  background-color:grey; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 250px;
+}
+
+.error_code[b-bkj3ctt125] {
+    position: absolute;
+    top: 40%;
+    left: 0;
+    width: 100%;
+    text-align: center;
+}
+
+.error_code #head[b-bkj3ctt125] {
+    font-size: 50px;
+}
+
+[b-bkj3ctt125] a {
+    font-size: 30px;
+}

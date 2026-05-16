@@ -1,0 +1,28 @@
+﻿@page
+@using RanksLibrary
+@model MapsModel
+@{
+    ViewData["Title"] = "All Maps";
+}
+<div id="maps">
+    @foreach (Map map in Model.GetDataFromLink())
+    {
+        <div class="map_card" style="background-image: url(@map.screenshot);">
+            <div style ="padding:20px;float:left;"></div >
+            <div style="width: 50%;padding:20px;padding-top:10px;margin-top:22px;float:left;background-color:rgba(255, 255, 255, 0.7);">
+                <h1><b>
+                    @map.name
+                </b></h1><p></p>
+                <h5 style="text-transform: capitalize;"><b><i>
+                    @for (int i = 0; i < map.gamemodes.Count; i++)
+                    {
+                        @map.gamemodes[i]
+                    }
+                </i></b></h5>
+                <p>
+                    @map.location
+                </p>
+            </div>
+        </div>
+    }
+</div>

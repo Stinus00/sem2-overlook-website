@@ -1,0 +1,109 @@
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\appsettings.Development.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\appsettings.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\fileName.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.staticwebassets.runtime.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.exe
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.deps.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.runtimeconfig.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\Newtonsoft.Json.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\RanksLibrary.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\RanksLibrary.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.AssemblyInfo.cs
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.MvcApplicationPartsAssemblyInfo.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.RazorAssemblyInfo.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.RazorAssemblyInfo.cs
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.build.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.development.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.OverwatchDetailsApp.Microsoft.AspNetCore.StaticWebAssets.props
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.build.OverwatchDetailsApp.props
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.OverwatchDetailsApp.props
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.OverwatchDetailsApp.props
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.pack.json
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Hero-Detail.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Heroes.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Maps.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\NotFound.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Profile.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\ProfileSearch.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Search.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\bundle\OverwatchDetailsApp.styles.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\projectbundle\OverwatchDetailsApp.bundle.scp.css
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.CopyComplete
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\refint\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.pdb
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.genruntimeconfig.cache
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\ref\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\School\Semester 2\Self Project\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Login.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\appsettings.Development.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\appsettings.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.staticwebassets.runtime.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.exe
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.deps.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.runtimeconfig.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\OverwatchDetailsApp.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\Newtonsoft.Json.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\System.Data.SqlClient.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\win-arm64\native\sni.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\win-x64\native\sni.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\win-x86\native\sni.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\DatabaseAccessLayers.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\ManagersLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\PlayerAPILibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\RanksAPILibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\SharedLibrary.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\SharedLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\ManagersLibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\PlayerAPILibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\RanksAPILibrary.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\DatabaseAccessLayers.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.AssemblyReference.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.GeneratedMSBuildEditorConfig.editorconfig
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.AssemblyInfoInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.AssemblyInfo.cs
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.CoreCompileInputs.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.MvcApplicationPartsAssemblyInfo.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.RazorAssemblyInfo.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.RazorAssemblyInfo.cs
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.build.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.development.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.OverwatchDetailsApp.Microsoft.AspNetCore.StaticWebAssets.props
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.build.OverwatchDetailsApp.props
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.buildMultiTargeting.OverwatchDetailsApp.props
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets\msbuild.buildTransitive.OverwatchDetailsApp.props
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\staticwebassets.pack.json
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Account.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\AccountReviews.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\GlobalStatistics.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Hero-Detail.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Heroes.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Login.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Maps.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\NotFound.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Profile.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\ProfileSearch.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Register.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Search.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\bundle\OverwatchDetailsApp.styles.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\projectbundle\OverwatchDetailsApp.bundle.scp.css
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.csproj.CopyComplete
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\refint\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.pdb
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\OverwatchDetailsApp.genruntimeconfig.cache
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\ref\OverwatchDetailsApp.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\Microsoft.Win32.SystemEvents.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\System.Drawing.Common.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\bin\Release\net8.0\runtimes\win\lib\net8.0\Microsoft.Win32.SystemEvents.dll
+\\Mac\Home\Documents\GitHub\sem2-individual-assignment\WebApp\OverwatchDetailsApp\OverwatchDetailsApp\obj\Release\net8.0\scopedcss\Pages\Shared\_LayoutDetails.cshtml.rz.scp.css

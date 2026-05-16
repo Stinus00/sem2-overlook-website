@@ -1,0 +1,32 @@
+﻿@page
+@model ContactModel
+@{
+    ViewData["Title"] = "Contact";
+}
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+</div>
+
+@if (TempData[ContactModel.MessageKey] is string message)
+{
+    <p>@message</p>
+}
+
+<h2>Contact Form</h2>
+<form method="post">
+    <label asp-for="Contact_Info.Name">Name</label>
+    <input asp-for="Contact_Info.Name" />
+
+    <label asp-for="Contact_Info.Email">Email</label>
+    <input asp-for="Contact_Info.Email" />
+
+    <label for="country">Country</label>
+    <select name="Country">
+        <option value="NL">The Netherlands</option>
+        <option value="USA">USA</option>
+        <option value="BE">Belgium</option>
+        <option value="other">Other</option>
+    </select>
+    <hr />
+    <button type="submit">a</button>
+</form>

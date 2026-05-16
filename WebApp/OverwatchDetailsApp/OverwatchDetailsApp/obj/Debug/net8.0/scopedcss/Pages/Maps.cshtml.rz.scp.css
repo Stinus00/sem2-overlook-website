@@ -1,0 +1,26 @@
+#maps[b-le89xhrztr] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .map_card[b-le89xhrztr] {
+    width: 525px;
+    height: 300px;
+    margin: 10px;
+    padding: 10px;
+    border: 1px solid black;
+    float: left;
+    color: rgba(0, 0, 0, 0.8);
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+  }
+  
+  .map_card h4[b-le89xhrztr] {
+    text-transform: capitalize;
+  }
+  
+  .map_card:hover[b-le89xhrztr]{
+    background-color: #f2f2f2;
+  }

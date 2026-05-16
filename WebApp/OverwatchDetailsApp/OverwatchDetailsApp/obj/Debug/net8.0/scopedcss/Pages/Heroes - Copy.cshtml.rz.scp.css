@@ -1,0 +1,34 @@
+#heroes[b-f82dzend6r] {
+  display:flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.hero_card[b-f82dzend6r] {
+  width: 525px;
+  margin: 10px;
+  padding: 10px;
+  border: 1px solid black;
+  color: black;
+  float: left;
+  background-image: linear-gradient(rgb(114, 208, 255), rgb(7, 166, 246));
+  background-color:rgb(114, 208, 255);
+  background-repeat: no-repeat;
+  background-position: 75%;
+}
+
+.hero_card h4[b-f82dzend6r] {
+  text-transform: capitalize;
+}
+
+.hero_card:hover[b-f82dzend6r]{
+  background-image: linear-gradient(rgb(114, 186, 255), rgb(7, 144, 246));
+  background-color: rgb(94, 194, 245);
+}
+
+.icon_background[b-f82dzend6r] {
+  background-color:grey; 
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 250px;
+}

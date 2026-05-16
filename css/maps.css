@@ -1,0 +1,26 @@
+#maps {
+    display:flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+  .map_card {
+    width: 550px;
+    height: 300px;
+    margin: 20px;
+    padding: 20px;
+    border: 1px solid black;
+    float: left;
+    color: rgba(0, 0, 0, 0.8);
+    background-color:aqua; 
+    background-repeat: no-repeat; 
+    background-size: cover;
+  }
+  
+  .map_card h4 {
+    text-transform: capitalize;
+  }
+  
+  .map_card:hover{
+    background-color: #f2f2f2;
+  }
